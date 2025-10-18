@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Magical 22nd Birthday for Sanskriti</title>
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Cormorant+Garamond:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Optional magic sound -->
+    <audio id="magic-reveal-sound" src="assets/magic_whoosh.mp3" preload="auto" muted></audio>
+
+    <!-- Envelope flood intro -->
+    <div id="envelope-flood">
+        <div id="scrolling-envelopes"></div>
+
+        <a href="letter.html" id="special-envelope-stack" class="envelope-link">
+            <img src="assets/envelope.png" alt="Special Hogwarts Letter" class="envelope-image">
+            <div class="magic-flash"></div>
+            <div class="address-text">
+                <p class="envelope-address">To: <span class="magical-name">The Brightest Witch of Her Age</span>, Sans</p>
+                <p class="envelope-address-line2">On her 22nd Birthday</p>
+            </div>
+        </a>
+    </div>
+
+    <!-- Script -->
+    <script src="script-envelope.js"></script>
+</body>
+</html>
